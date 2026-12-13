@@ -1,0 +1,19 @@
+# Maxfiy sozlamalar (parol, kalitlar) — GitHub'ga kirmasin
+.env
+.env.*
+*.pem
+*.key
+
+# macOS / Windows tizim fayllari
+.DS_Store
+Thumbs.db
+
+# Muharrir va vaqtinchalik fayllar
+.vscode/
+.idea/
+*.swp
+*.log
+.claude/settings.local.json
+
+# Agar kelajakda npm ishlatilsa
+node_modules/
